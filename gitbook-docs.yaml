@@ -1,10 +1,10 @@
 $schema: https://api.gitbook.com/gitbook-docs.yaml
 site:
-  title: Rule-Book
+  title: TAMILMP
   structure:
     - type: space
       key: rule-book
-      title: Rule-Book
+      title: TAMILMP
       path: rule-book
       default: true
       content:
