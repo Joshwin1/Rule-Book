@@ -1,0 +1,12 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+version: 1
+site:
+  title: Rule-Book
+  structure:
+    - type: space
+      key: rule-book
+      title: Rule-Book
+      path: rule-book
+      default: true
+      content:
+        directory: ./
