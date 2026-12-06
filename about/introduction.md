@@ -2,6 +2,7 @@
 description: >-
   Introduction to TAMILMP — our community purpose, roleplay philosophy,
   player responsibilities, administrative principles, and long-term vision.
+icon: compass
 ---
 
 # About TAMILMP

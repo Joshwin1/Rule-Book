@@ -2,6 +2,7 @@
 description: >-
   Official documentation, RolePlay Rulebook, community standards, and server
   information for TAMILMP — a GTA San Andreas Multiplayer RolePlay community.
+icon: house
 ---
 
 # TAMILMP

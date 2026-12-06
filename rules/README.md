@@ -2,6 +2,7 @@
 description: >-
   Overview of the official TAMILMP RolePlay Rulebook, covering rule structure,
   IC vs. OOC distinctions, and navigation across all 20 rule categories.
+icon: shield-halved
 ---
 
 # RolePlay Rulebook

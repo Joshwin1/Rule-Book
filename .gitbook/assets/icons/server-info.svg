@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+  <defs>
+    <radialGradient id="gSrv" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#09090F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tSrv" x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2B1845"/>
+      <stop offset="55%" stop-color="#141122"/>
+      <stop offset="100%" stop-color="#09090F"/>
+    </linearGradient>
+    <linearGradient id="bSrv" x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E9D5FF" stop-opacity="0.72"/>
+      <stop offset="50%" stop-color="#8B5CF6" stop-opacity="0.40"/>
+      <stop offset="100%" stop-color="#4C1D95" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="rSrv" x1="24" y1="4" x2="24" y2="22" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="3" y="3" width="42" height="42" rx="12" fill="url(#tSrv)" stroke="url(#bSrv)" stroke-width="1.25"/>
+  <circle cx="24" cy="24" r="18" fill="url(#gSrv)"/>
+  <path d="M15 4H33C39.6274 4 44 8.37258 44 15V19C35 22.5 13 22.5 4 19V15C4 8.37258 8.37258 4 15 4Z" fill="url(#rSrv)"/>
+  <!-- Server nodes emblem -->
+  <rect x="13.5" y="14.5" width="21" height="7.5" rx="2.5" fill="#A855F7" fill-opacity="0.26" stroke="#F5F3FF" stroke-width="1.75"/>
+  <rect x="13.5" y="26" width="21" height="7.5" rx="2.5" fill="#A855F7" fill-opacity="0.26" stroke="#DDD6FE" stroke-width="1.75"/>
+  <circle cx="17.8" cy="18.25" r="1.2" fill="#C084FC"/>
+  <circle cx="17.8" cy="29.75" r="1.2" fill="#C084FC"/>
+  <path d="M23 18.25H30.5M23 29.75H30.5" stroke="#DDD6FE" stroke-width="1.6" stroke-linecap="round"/>
+</svg>

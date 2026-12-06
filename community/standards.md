@@ -2,6 +2,7 @@
 description: >-
   TAMILMP Community Standards and Ethics defining respect, inclusivity,
   communication ethics, integrity, accountability, and staff ethics.
+icon: users
 ---
 
 # Community Standards

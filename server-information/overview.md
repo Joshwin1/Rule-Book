@@ -2,6 +2,7 @@
 description: >-
   Overview of the TAMILMP GTA San Andreas Multiplayer RolePlay server,
   supported platform, and technical documentation scope.
+icon: server
 ---
 
 # Server Overview

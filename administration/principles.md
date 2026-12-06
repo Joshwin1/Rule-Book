@@ -2,6 +2,7 @@
 description: >-
   TAMILMP Administrative Principles covering evidence standards, fair
   enforcement, impartiality, conflict-of-interest disclosure, and accountability.
+icon: gavel
 ---
 
 # Administrative Principles

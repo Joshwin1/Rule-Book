@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="132" height="132" viewBox="0 0 132 132" fill="none">
+  <defs>
+    <radialGradient id="favGlow" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.50"/>
+      <stop offset="65%" stop-color="#5B21B6" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#09090F" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="favTile" x1="8" y1="8" x2="124" y2="124" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#27173D"/>
+      <stop offset="50%" stop-color="#12101F"/>
+      <stop offset="100%" stop-color="#09090F"/>
+    </linearGradient>
+
+    <linearGradient id="favBorder" x1="8" y1="8" x2="124" y2="124" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E9D5FF" stop-opacity="0.72"/>
+      <stop offset="50%" stop-color="#8B5CF6" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#4C1D95" stop-opacity="0.25"/>
+    </linearGradient>
+
+    <linearGradient id="favGloss" x1="66" y1="10" x2="66" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="favShield" x1="34" y1="26" x2="98" y2="106" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C084FC" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#6D28D9" stop-opacity="0.22"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="6" y="6" width="120" height="120" rx="28" fill="url(#favTile)" stroke="url(#favBorder)" stroke-width="2"/>
+  <circle cx="66" cy="66" r="54" fill="url(#favGlow)"/>
+  <path d="M34 8H98C112.359 8 124 19.6406 124 34V48C100 58 32 58 8 48V34C8 19.6406 19.6406 8 34 8Z" fill="url(#favGloss)"/>
+  <path d="M66 26L100 42.5V72.5C100 92 85.2 105.5 66 110.5C46.8 105.5 32 92 32 72.5V42.5L66 26Z" fill="url(#favShield)" stroke="#DDD6FE" stroke-opacity="0.68" stroke-width="1.75"/>
+  <path d="M46 49H86M66 49V91" stroke="#FFFFFF" stroke-width="5.2" stroke-linecap="round"/>
+  <path d="M48 73L57.5 61.5L66 71L74.5 61.5L84 73" stroke="#C4B5FD" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
