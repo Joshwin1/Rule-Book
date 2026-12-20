@@ -1,10 +1,11 @@
 ---
+icon: comments
 description: >-
   Category 16 of the TAMILMP RolePlay Rulebook covering respectful chat,
   anti-spam, advertising, hate speech, threats, and privacy protection.
 ---
 
-# 16. Chat and Communication Rules
+# Chat and Communication Rules
 
 ## 16.1 Respectful Communication
 
