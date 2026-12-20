@@ -1,4 +1,5 @@
 ---
+icon: heart
 description: >-
   The seven core values that define player conduct, storytelling, and
   administration within the TAMILMP RolePlay community.
