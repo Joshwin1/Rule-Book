@@ -9,7 +9,7 @@ description: >-
 Welcome to the **TAMILMP Community and Support** hub. Use the channels below to connect with fellow players, request help, or resolve administrative matters.
 
 {% hint style="warning" %}
-**Owner Approval Notice:** Official external links, Discord invitations, and support ticket URLs are marked `[OWNER APPROVAL REQUIRED]` and will be activated once confirmed by the server owner.
+**Official Discord Invite:** https://discord.gg/zxaymGnRME
 {% endhint %}
 
 ---
