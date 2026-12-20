@@ -1,11 +1,11 @@
 ---
+icon: rotate-left
 description: >-
   Category 06 of the TAMILMP RolePlay Rulebook governing Revenge Killing (RK)
   and prohibiting post-death retaliation.
 ---
 
-# 06. Revenge Killing (RK)
-
+# Revenge Killing
 ## 6.1 Prohibition of Post-Death Retaliation
 
 **Explanation:**  
