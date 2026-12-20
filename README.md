@@ -7,7 +7,7 @@ icon: house
 
 # TAMILMP
 
-![TAMILMP RolePlay Community official banner featuring Tamil cultural architecture, modern city skylines, GTA San Andreas-inspired urban environments, and royal purple lighting](.gitbook/assets/tamilmp-banner.webp)
+![TAMILMP RolePlay Community official banner featuring Tamil cultural architecture, modern city skylines, GTA San Andreas-inspired urban environments, and royal purple lighting](.gitbook/assets/branding/tamilmp-logo.jpg)
 
 **TAMILMP** · **ROLEPLAY COMMUNITY**
 
