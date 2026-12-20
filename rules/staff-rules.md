@@ -1,10 +1,11 @@
 ---
+icon: user-shield
 description: >-
   Category 19 of the TAMILMP RolePlay Rulebook establishing ethical standards,
   impartiality, confidentiality, and accountability for all TAMILMP staff.
 ---
 
-# 19. Staff Rules
+# Staff Rules
 
 ## 19.1 Ethical Standards and Equal Accountability
 
