@@ -26,7 +26,7 @@ When a rule violation, exploit, or case of staff misconduct occurs, reporting it
 - A clear, factual summary of what happened (avoiding speculation or insults).
 - Links or attachments to unedited screenshots or video evidence.
 
-**Official Player Report Channel:** [Open Player Reports on Discord](https://discord.com/channels/1571540394167107725/1584290233233572020)
+**Official Player Report Channel:** [#bug-report](https://discord.com/channels/1571540394167107725/1584290233233572020)
 
 ---
 
