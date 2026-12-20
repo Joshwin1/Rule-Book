@@ -1,17 +1,8 @@
 ---
 description: Official documentation, RolePlay Rulebook, and community standards for TAMILMP — a GTA San Andreas Multiplayer RolePlay community.
 icon: house
-layout:
-  title:
-    visible: true
-  description:
-    visible: true
-  tableOfContents:
-    visible: false
-  outline:
-    visible: false
-  pagination:
-    visible: false
+cover: .gitbook/assets/tamilmp-banner.webp
+coverY: 0
 ---
 
 # TamilMP
@@ -20,7 +11,7 @@ layout:
 
 Welcome to the official **TAMILMP** documentation. Review the rules, learn how to get started, and connect with the community before entering Los Santos.
 
-[Read the Rulebook](rules/README.md){ .button .primary } [Getting Started](server-information/getting-started.md){ .button } [Join Discord](https://discord.gg/zxaymGnRME){ .button }
+<a href="rules/README.md" class="button primary">Read the Rulebook</a> <a href="server-information/getting-started.md" class="button secondary">Getting Started</a> <a href="https://discord.gg/zxaymGnRME" class="button secondary">Join Discord</a>
 
 ---
 
@@ -62,10 +53,9 @@ Welcome to the official **TAMILMP** documentation. Review the rules, learn how t
 
 ## Core Values
 
-* **Respect** — Treat every player behind the screen with dignity and courtesy.
-* **Fairness** — The same rules apply to players, faction leaders, and staff alike.
-* **Integrity** — Play honestly with zero tolerance for scamming or exploits.
-* **Accountability** — Own your actions in-character and out-of-character.
+{% hint style="info" %}
+Every rule and administrative decision in **TAMILMP** is built on **Respect**, **Fairness**, **Integrity**, and **Accountability** — equal standards for players, faction leaders, and staff alike.
+{% endhint %}
 
 ---
 
