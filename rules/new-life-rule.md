@@ -1,11 +1,11 @@
 ---
+icon: heart-pulse
 description: >-
   Category 08 of the TAMILMP RolePlay Rulebook explaining the New Life Rule
   (NLR), character death consequences, and memory separation.
 ---
 
-# 08. New Life Rule (NLR)
-
+# New Life Rule
 ## 8.1 Purpose of Character Death and Memory Separation
 
 **Explanation:**  
