@@ -1,10 +1,11 @@
 ---
+icon: circle-check
 description: >-
   Category 15 of the TAMILMP RolePlay Rulebook explaining designated Safe Zones
   and player conduct expectations within protected areas.
 ---
 
-# 15. Safe Zones
+# Safe Zones
 
 ## 15.1 Purpose of Designated Safe Zones
 
