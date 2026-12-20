@@ -1,11 +1,11 @@
 ---
+icon: crosshairs
 description: >-
   Category 05 of the TAMILMP RolePlay Rulebook defining Deathmatching (DM) and
   the requirement for legitimate roleplay justification before using violence.
 ---
 
-# 05. Deathmatching (DM)
-
+# Deathmatching
 ## 5.1 Random or Unjustified Attacks
 
 **Explanation:**  
