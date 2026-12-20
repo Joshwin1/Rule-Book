@@ -1,10 +1,11 @@
 ---
+icon: user-pen
 description: >-
   Category 11 of the TAMILMP RolePlay Rulebook covering character identity,
   background, consistency, realistic progression, and consequences.
 ---
 
-# 11. Character Development
+# Character Development
 
 ## 11.1 Character Identity and Background
 
