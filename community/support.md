@@ -35,7 +35,7 @@ Need help with character setup, roleplay questions, or general server guidance?
 If you witness a rule violation, harassment, or exploit in-game or in community spaces:
 
 - Review the evidence guidelines on [Reporting Violations](../administration/reporting.md).
-**Official Report Channel / Ticket System:** [Open Reports / Tickets on Discord](https://discord.com/channels/1571540394167107725/1579559758774669322)
+**Official Report Channel / Ticket System:** [#dispute](https://discord.com/channels/1571540394167107725/1579559758774669322)
 
 ---
 
@@ -44,7 +44,7 @@ If you witness a rule violation, harassment, or exploit in-game or in community 
 Experiencing connection errors, client crashes, or installation issues?
 
 - Check [Connection Information](../server-information/connection.md) for verified client requirements.
-**Technical Support Channel:** [Open Technical Support on Discord](https://discord.com/channels/1571540394167107725/1571543940182712330)
+**Technical Support Channel:** [#help-desk](https://discord.com/channels/1571540394167107725/1571543940182712330)
 
 ---
 
