@@ -1,10 +1,11 @@
 ---
+icon: mask
 description: >-
   Category 12 of the TAMILMP RolePlay Rulebook governing legitimate
   roleplay-based robbery and the strict prohibition of all scamming.
 ---
 
-# 12. Robbery and Scamming
+# Robbery and Scamming
 
 ## 12.1 RolePlay-Based Robbery
 
