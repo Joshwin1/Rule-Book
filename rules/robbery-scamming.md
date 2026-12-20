@@ -42,4 +42,3 @@ Legitimate robbery RolePlay is an open, confrontational IC scenario (for example
 - **Acceptable (Legitimate Robbery RP):** Initiating an IC armed robbery in a non-Safe Zone with clear roleplay dialogue, giving the victim a fair opportunity to comply under FearRP, and concluding the scene without killing a compliant victim.
 
 **Clarification:**  
-Specific robbery value limits, eligible items, and cooldown periods remain `[OWNER APPROVAL REQUIRED]`. No financial limits or punishment values are implied here.
