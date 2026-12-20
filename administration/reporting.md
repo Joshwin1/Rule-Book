@@ -26,7 +26,7 @@ When a rule violation, exploit, or case of staff misconduct occurs, reporting it
 - A clear, factual summary of what happened (avoiding speculation or insults).
 - Links or attachments to unedited screenshots or video evidence.
 
-**Official Player Report Channel:** `[OWNER APPROVAL REQUIRED]`
+**Official Player Report Channel:** [Open Player Reports on Discord](https://discord.com/channels/1571540394167107725/1584290233233572020)
 
 ---
 
@@ -34,7 +34,6 @@ When a rule violation, exploit, or case of staff misconduct occurs, reporting it
 
 If you discover a script bug or economy exploit, do **not** test it repeatedly or share it publicly. Follow [17.2 Responsible Vulnerability Reporting](../rules/bug-exploitation.md#172-responsible-vulnerability-reporting-and-cooperation) and submit it privately via:
 
-- **Private Bug / Security Report Channel:** `[OWNER APPROVAL REQUIRED]`
 
 ---
 
@@ -42,7 +41,7 @@ If you discover a script bug or economy exploit, do **not** test it repeatedly o
 
 If you believe a staff member abused permissions, acted with bias, or violated [19. Staff Rules](../rules/staff-rules.md), you may submit a confidential escalation to senior administration:
 
-- **Senior Administration / Staff Complaint Channel:** `[OWNER APPROVAL REQUIRED]`
+**Senior Administration / Staff Complaint Channel:** Contact **@Vanguard** on Discord.
 
 {% hint style="info" %}
 **Anti-Retaliation Protection:** Players who submit good-faith rule reports, bug reports, or staff misconduct complaints are protected against retaliation from both players and staff members under [1.6 Cooperation and Anti-Retaliation](../rules/general-rules.md#16-cooperation-with-legitimate-staff-investigations) and [19.2 Staff Rules](../rules/staff-rules.md#192-responsible-permissions-confidentiality-and-anti-retaliation).
