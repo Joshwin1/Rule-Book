@@ -1,10 +1,11 @@
 ---
+icon: gavel
 description: >-
   Category 20 of the TAMILMP RolePlay Rulebook explaining how rule violations
   are reviewed, how evidence and context are evaluated, and how appeals work.
 ---
 
-# 20. Punishments and Appeals
+# Punishments and Appeals
 
 ## 20.1 Fair Enforcement Framework
 
