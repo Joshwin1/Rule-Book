@@ -30,7 +30,7 @@ Real-world internet outages, power cuts, and GTA San Andreas client crashes happ
 
 **Expected Procedure After an Accidental Crash:**
 1. Reconnect to the server as soon as reasonably possible.
-2. Notify the other participants (via Discord channel [Support & Crash Channel](https://discord.com/channels/1571540394167107725/1583839744016646235)) that you crashed and wish to resume the scene fairly.
+2. Notify the other participants (via Discord channel [#chat](https://discord.com/channels/1571540394167107725/1583839744016646235)) that you crashed and wish to resume the scene fairly.
 3. Return to the scene or coordinate with staff so the roleplay can continue without unfair advantage to either side.
 
 **Clarification:**  
