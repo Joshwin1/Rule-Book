@@ -1,10 +1,11 @@
 ---
+icon: lock
 description: >-
   Category 18 of the TAMILMP RolePlay Rulebook covering account ownership,
   credential protection, account sharing, impersonation, and recovery.
 ---
 
-# 18. Account Security
+# Account Security
 
 ## 18.1 Account Ownership and Credential Protection
 
