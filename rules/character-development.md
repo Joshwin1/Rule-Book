@@ -13,7 +13,7 @@ description: >-
 A compelling roleplay city is built on believable characters. Every character should have a coherent name, background, personality, and set of motivations that fit within the TAMILMP setting.
 
 **Prohibited Behaviour:**
-- Using celebrity names, meme names, offensive words, or non-roleplay symbols as character names (naming rules subject to `[OWNER APPROVAL REQUIRED]`).
+- Using meme names, offensive words, or non-roleplay names/symbols (such as gaming tags) as character names. Celebrity names are allowed.
 - Creating "everything-expert" characters with no flaws, weaknesses, or believable history.
 
 ---
