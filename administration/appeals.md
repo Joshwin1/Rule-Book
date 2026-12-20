@@ -23,8 +23,8 @@ Follow these six steps to ensure your appeal can be reviewed clearly and fairly:
 
 ---
 
-## Appeal Guidelines and Owner Approval
+## Appeal Guidelines
 
 - **Be Honest and Respectful:** Taking accountability for an honest mistake is viewed far more favourably than denying clear evidence or insulting staff.
 - **No Ban Evasion:** Creating alternate accounts while an appeal is pending undermines the review process.
-- **Official Appeal Portal & Response Timelines:** `[OWNER APPROVAL REQUIRED]` — The official appeal submission link, target response timeframes, and senior review contacts will be added once confirmed by the server owner.
+- **Official Appeal Channel & Response Timeline:** Submit via **Direct Messages (DMs)** to **@Vanguard** on Discord. Expected review time: **3 to 4 days**.
