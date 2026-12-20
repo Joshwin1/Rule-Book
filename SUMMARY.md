@@ -40,7 +40,6 @@
 
 * [Server Overview](server-information/overview.md)
 * [Getting Started](server-information/getting-started.md)
-* [Connection Information](server-information/connection.md)
 
 ## Administration
 
