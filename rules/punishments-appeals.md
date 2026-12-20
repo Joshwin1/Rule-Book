@@ -33,8 +33,3 @@ If a player believes a staff member violated [19. Staff Rules](staff-rules.md) o
 
 ---
 
-## 20.3 Enforcement Details Pending Owner Approval
-
-{% hint style="warning" %}
-**`[OWNER APPROVAL REQUIRED]`** — Specific punishment tiers, warning thresholds, jail/mute/ban durations, fine amounts, and administrative command syntax are intentionally omitted here and will only be published after explicit confirmation by the server owner.
-{% endhint %}
