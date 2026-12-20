@@ -1,11 +1,11 @@
 ---
+icon: car-burst
 description: >-
   Category 07 of the TAMILMP RolePlay Rulebook defining Vehicle Deathmatching
   (VDM) and distinguishing deliberate vehicle abuse from accidental collisions.
 ---
 
-# 07. Vehicle Deathmatching (VDM)
-
+# Vehicle Deathmatching
 ## 7.1 Intentional Misuse of Vehicles as Weapons
 
 **Explanation:**  
