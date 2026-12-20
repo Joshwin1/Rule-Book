@@ -34,4 +34,4 @@ Factions and organisations—whether legal, commercial, or criminal—shape the 
 
 ## 14.3 Faction-Specific Regulations
 
-- **Slot Limits, War Rules & Official Status:** `[OWNER APPROVAL REQUIRED]` — Exact faction member caps, official/unofficial registration criteria, turf/conflict rules, and faction-specific regulations require server owner approval.
+- **Slot Limits, War Rules & Official Status:** Stats and limits vary depending on the faction.
