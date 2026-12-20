@@ -24,5 +24,5 @@ A player initiates a gunfight outside a public building, takes damage, and immed
 
 ## 15.2 Safe Zone Locations and Boundaries
 
-- **Official Safe Zone List:** `[OWNER APPROVAL REQUIRED]` — Exact Safe Zone locations, radius boundaries, and any script-enforced protections will be published once confirmed by the server owner.
+**Official Safe Zone List:** All faction areas (**Police**, **EMS**, **Mechanic**, **Car Dealership**, and **Reporter**).
 - **Clarification:** Law enforcement officers may still conduct lawful, peaceful arrests or traffic enforcement near public areas in accordance with [13. Police and Emergency Services](police-emergency-services.md), without unnecessary escalation.
