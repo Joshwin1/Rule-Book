@@ -1,10 +1,11 @@
 ---
+icon: people-group
 description: >-
   Category 14 of the TAMILMP RolePlay Rulebook covering faction leadership
   accountability, member conduct, recruitment, and conflict management.
 ---
 
-# 14. Faction Rules
+# Faction Rules
 
 ## 14.1 Organisational Responsibility and Leadership Accountability
 
