@@ -22,7 +22,7 @@ Experience a virtual city where every character has a story, every decision has 
 | **Explore TAMILMP** | Community identity, roleplay philosophy, and long-term vision. | [About TAMILMP](about/introduction.md) |
 | **Read RolePlay Rules** | Complete 20-category RolePlay Rulebook and conduct standards. | [RolePlay Rulebook](rules/README.md) |
 | **Getting Started** | Beginner guide to roleplay, character creation, and IC/OOC etiquette. | [Getting Started](server-information/getting-started.md) |
-| **Connection & Support** | Verified connection info, community support, and reporting channels. | [Connection Information](server-information/connection.md) · [Community & Support](community/support.md) |
+| **Community & Support** | Community support, guidelines, and reporting channels. | [Community & Support](community/support.md) |
 
 ---
 
@@ -78,5 +78,4 @@ Before entering the city, every player should review the [RolePlay Rulebook](rul
 ## Getting Started, Support & Reporting
 
 - **New to RolePlay?** Read [Getting Started](server-information/getting-started.md) and [Server Overview](server-information/overview.md).
-- **Ready to Connect?** Check [Connection Information](server-information/connection.md) for verified server details.
 - **Need Help or Want to Report an Issue?** Visit [Community and Support](community/support.md), [Reporting Violations](administration/reporting.md), and the [Appeals Process](administration/appeals.md).
