@@ -9,7 +9,7 @@ description: >-
 Welcome to the **TAMILMP Community and Support** hub. Use the channels below to connect with fellow players, request help, or resolve administrative matters.
 
 {% hint style="warning" %}
-**Official Discord Invite:** https://discord.gg/zxaymGnRME
+**Official Discord Invite:** [discord.gg/zxaymGnRME](https://discord.gg/zxaymGnRME)
 {% endhint %}
 
 ---
@@ -18,7 +18,7 @@ Welcome to the **TAMILMP Community and Support** hub. Use the channels below to 
 
 Our official Discord server serves as the central hub for community announcements, player support, and OOC discussion.
 
-- **Official Discord Invite:** `[OWNER APPROVAL REQUIRED]`
+**Official Discord Invite:** [discord.gg/zxaymGnRME](https://discord.gg/zxaymGnRME)
 
 ---
 
@@ -26,7 +26,7 @@ Our official Discord server serves as the central hub for community announcement
 
 Need help with character setup, roleplay questions, or general server guidance?
 
-- **General Help & New Player Guidance:** Start with the [Getting Started](../server-information/getting-started.md) guide, or ask in the designated support channel once published (`[OWNER APPROVAL REQUIRED]`).
+- **General Help & New Player Guidance:** Start with the [Getting Started](../server-information/getting-started.md) guide, or ask in **#chat** on our [official Discord](https://discord.gg/zxaymGnRME).
 
 ---
 
@@ -35,7 +35,7 @@ Need help with character setup, roleplay questions, or general server guidance?
 If you witness a rule violation, harassment, or exploit in-game or in community spaces:
 
 - Review the evidence guidelines on [Reporting Violations](../administration/reporting.md).
-- **Official Report Channel / Ticket System:** `[OWNER APPROVAL REQUIRED]`
+**Official Report Channel / Ticket System:** [Open Reports / Tickets on Discord](https://discord.com/channels/1571540394167107725/1579559758774669322)
 
 ---
 
@@ -44,7 +44,7 @@ If you witness a rule violation, harassment, or exploit in-game or in community 
 Experiencing connection errors, client crashes, or installation issues?
 
 - Check [Connection Information](../server-information/connection.md) for verified client requirements.
-- **Technical Support Channel:** `[OWNER APPROVAL REQUIRED]`
+**Technical Support Channel:** [Open Technical Support on Discord](https://discord.com/channels/1571540394167107725/1571543940182712330)
 
 ---
 
