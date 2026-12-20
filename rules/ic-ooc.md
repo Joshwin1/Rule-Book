@@ -1,10 +1,11 @@
 ---
+icon: masks-theater
 description: >-
   Category 02 of the TAMILMP RolePlay Rulebook defining In-Character (IC) and
   Out-of-Character (OOC) boundaries, communication channels, and separation.
 ---
 
-# 02. In-Character and Out-of-Character Rules
+# In-Character and Out-of-Character Rules
 
 Keeping **In-Character (IC)** storytelling separate from **Out-of-Character (OOC)** reality is the foundation of immersive RolePlay.
 
