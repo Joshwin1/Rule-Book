@@ -1,10 +1,11 @@
 ---
+icon: shield-halved
 description: >-
   Category 13 of the TAMILMP RolePlay Rulebook establishing conduct, authority,
   and evidence-based standards for Police and Emergency Services.
 ---
 
-# 13. Police and Emergency Services
+# Police and Emergency Services
 
 ## 13.1 Professional Conduct and Fair Treatment
 
