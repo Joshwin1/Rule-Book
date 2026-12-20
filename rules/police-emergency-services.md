@@ -34,7 +34,3 @@ An officer detains and searches a civilian solely because they recognise the pla
 
 ---
 
-## 13.3 Department Policies and Owner Approval
-
-- **Department SOPs:** `[OWNER APPROVAL REQUIRED]` — Specific department Standard Operating Procedures (SOPs), pursuit rules, weapon tiers, fine schedules, and jail durations are maintained by department leadership and subject to server owner approval.
-- **Corruption RolePlay:** Whether any form of IC police corruption is permitted or strictly prohibited is subject to `[OWNER APPROVAL REQUIRED]`.
