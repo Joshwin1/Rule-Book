@@ -26,7 +26,7 @@ When a rule violation, exploit, or case of staff misconduct occurs, reporting it
 - A clear, factual summary of what happened (avoiding speculation or insults).
 - Links or attachments to unedited screenshots or video evidence.
 
-**Official Player Report Channel:** [#bug-report](https://discord.com/channels/1571540394167107725/1584290233233572020)
+**Official Player Report Channel:** [#dispute](https://discord.com/channels/1571540394167107725/1579559758774669322)
 
 ---
 
@@ -35,6 +35,8 @@ When a rule violation, exploit, or case of staff misconduct occurs, reporting it
 If you discover a script bug or economy exploit, do **not** test it repeatedly or share it publicly. Follow [17.2 Responsible Vulnerability Reporting](../rules/bug-exploitation.md#172-responsible-vulnerability-reporting-and-cooperation) and submit it privately via:
 
 
+
+- **Bug Report Channel:** [#bug-report](https://discord.com/channels/1571540394167107725/1584290233233572020)
 ---
 
 ## Reporting Administrative Misconduct
