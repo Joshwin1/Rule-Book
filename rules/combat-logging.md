@@ -1,10 +1,11 @@
 ---
+icon: right-from-bracket
 description: >-
   Category 10 of the TAMILMP RolePlay Rulebook prohibiting Combat Logging —
   intentionally disconnecting to evade active roleplay or consequences.
 ---
 
-# 10. Combat Logging
+# Combat Logging
 
 ## 10.1 Prohibiting Intentional Disconnection
 
