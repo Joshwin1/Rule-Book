@@ -16,7 +16,7 @@ icon: server
 ## Supported Game and Multiplayer Platform
 
 - **Base Game:** Grand Theft Auto: San Andreas (PC)
-- **Multiplayer Client:** GTA San Andreas Multiplayer (SA-MP / open.mp) — exact supported client build `[OWNER APPROVAL REQUIRED]`
+**Multiplayer Client:** **TamilMP Custom Launcher** — [Download on Discord](https://discord.com/channels/1571540394167107725/1580634423106211942)
 - **Server Mode:** RolePlay (RP)
 
 ---
