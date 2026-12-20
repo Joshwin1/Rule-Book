@@ -1,11 +1,11 @@
 ---
+icon: hand
 description: >-
   Category 09 of the TAMILMP RolePlay Rulebook governing Fear RolePlay (FearRP)
   — realistic self-preservation and responses to credible threats.
 ---
 
-# 09. Fear RolePlay (FearRP)
-
+# Fear RolePlay
 ## 9.1 Realistic Self-Preservation and Situational Awareness
 
 **Explanation:**  
