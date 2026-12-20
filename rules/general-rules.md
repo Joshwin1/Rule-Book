@@ -1,10 +1,11 @@
 ---
+icon: shield
 description: >-
   Category 01 of the TAMILMP RolePlay Rulebook covering respect, fair play,
   harassment, loopholes, impersonation, third-party tools, and staff cooperation.
 ---
 
-# 01. General Server Rules
+# General Server Rules
 
 These foundational rules govern **player behaviour (OOC)** across all TAMILMP platforms, including the game server, official Discord, and community forums.
 
