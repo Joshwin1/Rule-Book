@@ -26,5 +26,3 @@ Because character death severs the continuity of that confrontation under [08. N
 ## 6.2 Existing Server Values and Clarifications
 
 - **Accidental or Bugged Deaths:** If a character dies due to a verified server bug, desync, or rule-breaking Deathmatch (DM), the player should report the incident rather than retaliating in character.
-- **Existing Server RK Cooldown Timer:** `[OWNER APPROVAL REQUIRED — EXISTING SERVER VALUE NOT VERIFIED]` *(no server source or configuration files were present in the documentation workspace to verify this value).*
-- **Existing Server Return-to-Area Distance:** `[OWNER APPROVAL REQUIRED — EXISTING SERVER VALUE NOT VERIFIED]` *(no server source or configuration files were present in the documentation workspace to verify this value).*
