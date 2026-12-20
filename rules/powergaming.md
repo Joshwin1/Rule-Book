@@ -1,11 +1,11 @@
 ---
+icon: bolt
 description: >-
   Category 04 of the TAMILMP RolePlay Rulebook prohibiting Powergaming (PG) —
   unrealistic actions, forcing outcomes, and ignoring character limitations.
 ---
 
-# 04. Powergaming (PG)
-
+# Powergaming
 ## 4.1 Unrealistic Actions and Ignoring Limitations
 
 **Explanation:**  
