@@ -1,11 +1,11 @@
 ---
+icon: brain
 description: >-
   Category 03 of the TAMILMP RolePlay Rulebook prohibiting Metagaming (MG) —
   using out-of-character information to influence in-character decisions.
 ---
 
-# 03. Metagaming (MG)
-
+# Metagaming
 ## 3.1 Definition and Prohibition of Metagaming
 
 **Explanation:**  
