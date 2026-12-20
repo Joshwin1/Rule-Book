@@ -28,6 +28,6 @@ Each communication platform and channel has a dedicated purpose:
 
 - **In-Game IC Channels:** Reserved strictly for character speech, actions, and IC radio/phone communication.
 - **In-Game OOC Channels:** Reserved for brief, polite out-of-character clarifications or technical checks.
-- **Official Discord / Support Channels:** Reserved for community discussion, announcements, bug reports, and formal support requests (`<#1583839744016646235>`).
+- **Official Discord / Support Channels:** Reserved for community discussion, announcements, bug reports, and formal support requests ([Support & Crash Channel](https://discord.com/channels/1571540394167107725/1583839744016646235)).
 
 **Clarification:**  
