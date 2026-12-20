@@ -62,5 +62,5 @@ Every rule and administrative decision in **TAMILMP** is built on **Respect**, *
 ## Official Links
 
 * **Discord Community:** [discord.gg/zxaymGnRME](https://discord.gg/zxaymGnRME)
-* **Support & Crash Reports:** [Support & Crash Channel](https://discord.com/channels/1571540394167107725/1583839744016646235)
-* **Bug & Exploit Reports:** [Bug & Exploit Reports](https://discord.com/channels/1571540394167107725/1584290233233572020)
+* **Support & Crash Reports:** [#chat](https://discord.com/channels/1571540394167107725/1583839744016646235)
+* **Bug & Exploit Reports:** [#bug-report](https://discord.com/channels/1571540394167107725/1584290233233572020)
